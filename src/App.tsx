@@ -32,8 +32,8 @@ const ContactForm = () => {
     alert("Mensagem enviada com sucesso! Entraremos em contato em breve.");
   };
 
-  return (
-    <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
+  return {
+    /*<form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="animate-on-scroll">
           <label
@@ -130,8 +130,8 @@ const ContactForm = () => {
           Solicitar Orçamento Gratuito
         </button>
       </div>
-    </form>
-  );
+    </form>*/
+  };
 };
 
 function App() {
@@ -223,7 +223,7 @@ function App() {
     });
 
     // Animação de contadores
-    gsap.utils.toArray(".counter").forEach((counter) => {
+    /*gsap.utils.toArray(".counter").forEach((counter) => {
       const target = parseInt(counter.getAttribute("data-target"));
       gsap.fromTo(
         counter,
@@ -251,7 +251,7 @@ function App() {
           },
         }
       );
-    });
+    });*/
 
     // Animação de parallax para hero
     gsap.to(".hero-bg", {
@@ -526,7 +526,15 @@ function App() {
               <button className="bg-amber-600 hover:bg-amber-700 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-xl text-sm sm:text-base">
                 Solicitar Orçamento
               </button>
-              <button className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-sm sm:text-base">
+              <button
+                className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-sm sm:text-base"
+                onClick={() => {
+                  const section = document.getElementById("projetos");
+                  if (section) {
+                    section.scrollIntoView({ behavior: "smooth" });
+                  }
+                }}
+              >
                 Ver Projetos
               </button>
             </div>
@@ -547,7 +555,7 @@ function App() {
                   className="counter text-2xl sm:text-3xl lg:text-4xl font-bold text-amber-600 mb-1 sm:mb-2"
                   data-target="500"
                 >
-                  +0
+                  +500
                 </div>
                 <div className="text-gray-600 text-xs sm:text-sm lg:text-base">
                   Projetos Realizados
@@ -558,7 +566,7 @@ function App() {
                   className="counter text-2xl sm:text-3xl lg:text-4xl font-bold text-amber-600 mb-1 sm:mb-2"
                   data-target="15"
                 >
-                  +0
+                  +10
                 </div>
                 <div className="text-gray-600 text-xs sm:text-sm lg:text-base">
                   Anos de Experiência
@@ -569,7 +577,7 @@ function App() {
                   className="counter text-2xl sm:text-3xl lg:text-4xl font-bold text-amber-600 mb-1 sm:mb-2"
                   data-target="100"
                 >
-                  0%
+                  100%
                 </div>
                 <div className="text-gray-600 text-xs sm:text-sm lg:text-base">
                   Clientes Satisfeitos
@@ -580,7 +588,7 @@ function App() {
                   className="counter text-2xl sm:text-3xl lg:text-4xl font-bold text-amber-600 mb-1 sm:mb-2"
                   data-target="24"
                 >
-                  0h
+                  24h
                 </div>
                 <div className="text-gray-600 text-xs sm:text-sm lg:text-base">
                   Atendimento Rápido
@@ -723,9 +731,9 @@ function App() {
                     </div>
                   </div>
                 </div>
-                <button className="bg-amber-600 hover:bg-amber-700 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-sm sm:text-base">
+                {/*<button className="bg-amber-600 hover:bg-amber-700 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-sm sm:text-base">
                   Conhecer Nossa História
-                </button>
+                </button>*/}
               </div>
               <div className="gsap-fade-up order-first lg:order-last">
                 <div className="relative">
@@ -799,7 +807,10 @@ function App() {
         </section>
 
         {/* Contact Section */}
-        <section id="contato" className="py-12 sm:py-16 lg:py-20 bg-white">
+        <section
+          id="contato"
+          className="flex items-center py-12 sm:py-16 lg:py-20 bg-white"
+        >
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-10 sm:mb-12 lg:mb-16 gsap-fade-up">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 px-4">
@@ -854,8 +865,8 @@ function App() {
                 </div>
               </div>
 
-              <div className="gsap-fade-up">
-                <form className="gsap-stagger space-y-4 sm:space-y-6">
+              {/*<div className="gsap-fade-up">
+               <form className="gsap-stagger space-y-4 sm:space-y-6">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                     <input
                       type="text"
@@ -893,7 +904,7 @@ function App() {
                     Solicitar Orçamento Gratuito
                   </button>
                 </form>
-              </div>
+              </div>*/}
             </div>
           </div>
         </section>
@@ -948,8 +959,8 @@ function App() {
                 </ul>
               </div>
             </div>
-            <div className="border-t border-gray-800 mt-6 sm:mt-8 pt-6 sm:pt-8 text-center text-gray-400 gsap-fade-up">
-              <p className="text-sm sm:text-base">
+            <div className="mt-8 border-t border-gray-800 pt-6 text-center text-gray-400">
+              <p className="text-sm ">
                 &copy; 2024 MóveisPlus. Todos os direitos reservados.
               </p>
             </div>

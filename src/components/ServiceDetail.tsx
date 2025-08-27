@@ -348,7 +348,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId }) => {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <div className="flex items-center">
+            {/*<div className="flex items-center">
               <h1
                 className={`text-xl font-bold transition-colors duration-300 ${
                   scrollY > 50 ? "text-gray-900" : "text-white"
@@ -358,7 +358,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId }) => {
               </h1>
             </div>
 
-            <div className="flex items-center gap-4">
+            {/*<div className="flex items-center gap-4">
               <a
                 href="tel:(11)99999-9999"
                 className={`transition-colors duration-300 hover:text-amber-600 ${
@@ -375,7 +375,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId }) => {
               >
                 <Mail size={20} />
               </a>
-            </div>
+            </div>*/}
           </div>
         </div>
       </nav>
