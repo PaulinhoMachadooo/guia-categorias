@@ -4,94 +4,130 @@ export const categorias: Categoria[] = [
   {
     id: "academia",
     nome: "Academia",
-    icone: "Dumbbell",
-    cor: "bg-yellow-500",
-    descricao: "Academia, fitness e bem-estar",
   },
   {
-    id: "alimentacao",
-    nome: "Alimentação",
-    icone: "UtensilsCrossed",
-    cor: "bg-orange-500",
-    descricao:
-      "Alimentação, restaurantes, pizzarias, lanchonetes, padarias e cafeterias",
+    id: "açougue",
+    nome: "Açougue",
   },
   {
-    id: "servicos",
-    nome: "Serviços",
-    icone: "Wrench",
-    cor: "bg-blue-500",
-    descricao: "Serviços profissionais, consultoria e assistência técnica",
+    id: "agua e gas",
+    nome: "Água e Gás",
   },
   {
-    id: "varejo",
-    nome: "Varejo",
-    icone: "ShoppingBag",
-    cor: "bg-green-500",
-    descricao: "Lojas, boutiques, mercados e comércio em geral",
+    id: "alarme e seguranca",
+    nome: "Alarme e Segurança",
   },
   {
-    id: "saude",
-    nome: "Saúde",
-    icone: "Heart",
-    cor: "bg-red-500",
-    descricao: "Clínicas, farmácias, laboratórios e profissionais da saúde",
+    id: "aluguel de equipamentos",
+    nome: "Aluguel de Equipamentos",
+  },
+   {
+    id: "alvara e licenças",
+    nome: "Alvará e Licenças",
   },
   {
-    id: "beleza",
-    nome: "Beleza",
-    icone: "Scissors",
-    cor: "bg-pink-500",
-    descricao: "Salões de beleza, barbearias e estética",
+    id: "artigos de festa",
+    nome: "Artigos de Festa",
   },
   {
-    id: "educacao",
-    nome: "Educação",
-    icone: "GraduationCap",
-    cor: "bg-purple-500",
-    descricao: "Escolas, cursos, universidades e ensino",
+    id: "assistencia tecnica",
+    nome: "Assistência Técnica",
   },
   {
-    id: "viagens",
-    nome: "Viagens",
-    icone: "Plane",
-    cor: "bg-blue-600",
-    descricao: "Agências de viagens, turismo e hospedagem",
+    id: "auto eletrica",
+    nome: "Auto Elétrica",
   },
   {
-    id: "transporte",
-    nome: "Transporte",
-    icone: "Bus",
-    cor: "bg-red-500",
-    descricao: "Serviços de transporte, táxis e aplicativos",
+    id: "auto escola",
+    nome: "Auto Escola",
   },
   {
-    id: "tecnologia",
-    nome: "Tecnologia",
-    icone: "Laptop",
-    cor: "bg-blue-500",
-    descricao: "Lojas de eletrônicos, informática e tecnologia",
+    id: "auto pecas",
+    nome: "Auto Peças",
+  },
+   {
+    id: "banho e tosa",
+    nome: "Banho e Tosa",
   },
   {
-    id: "entretenimento",
-    nome: "Entretenimento",
-    icone: "Film",
-    cor: "bg-yellow-500",
-    descricao: "Cinema, teatro, shows e eventos culturais",
+    id: "barbearia",
+    nome: "Barbearia",
   },
   {
-    id: "esportes",
-    nome: "Esportes",
-    icone: "Trophy",
-    cor: "bg-green-400",
-    descricao: "Lojas de artigos esportivos",
+    id: "bebidas",
+    nome: "Bebidas",
   },
   {
-    id: "animais",
-    nome: "Animais",
-    icone: "PawPrint",
-    cor: "bg-orange-500",
-    descricao: "Pet shops, clínicas veterinárias e adoção de animais",
+    id: "beleza e estetica",
+    nome: "Beleza e Estética",
+  },
+  {
+    id: "borracharia",
+    nome: "Borracharia",
+  },
+  {
+    id: "cartorio",
+    nome: "Cartório",
+  },
+  {
+    id: "chaveiro",
+    nome: "Chaveiro",
+  },
+  {
+    id: "clinica e laboratorio",
+    nome: "Clínica e Laboratório",
+  },
+  {
+    id: "clinica veterinaria",
+    nome: "Clínica Veterinária",
+  },
+  {
+    id: "comida",
+    nome: "Comida",
+  },
+  {
+    id: "doces e salgados",
+    nome: "Doces e Salgados",
+  },
+  {
+    id: "imobiliaria",
+    nome: "Imobiliária",
+  },
+  {
+    id: "material de construcao",
+    nome: "Material de Construção",
+  },
+  {
+    id: "moveis e decoracao",
+    nome: "Móveis e Decoração",
+  },
+  {
+    id: "padaria",
+    nome: "Padaria",
+  },
+  {
+    id: "pet shop",
+    nome: "Pet Shop",
+  },
+  {
+    id: "piscina e jardim",
+    nome: "Piscina e Jardim",
+  },
+  {
+    id: "pizzaria",
+    nome: "Pizzaria",
+  },
+  {
+    id: "posto de combustivel",
+    nome: "Posto de Combustível",
+  },
+  {
+    id: "restaurante",
+    nome: "Restaurante",
+  },
+  {
+    id: "tapeçaria",
+    nome: "Tapeçaria",
   },
 ];
 
@@ -100,7 +136,7 @@ export const comercios: Comercio[] = [
   {
     id: "pizzaria-surreal",
     nome: "Pizzaria Surreal",
-    categoria: "alimentacao",
+    categoria: "pizzaria",
     descricao:
       "Pizzaria com ingredientes frescos e sabores surreal. Ambiente aconchegante e familiar.",
     endereco: "Rua Newton Prado, 535 - Centro",
@@ -132,7 +168,7 @@ export const comercios: Comercio[] = [
   {
     id: "fran-pet",
     nome: "Fran Pet",
-    categoria: "animais",
+    categoria: "banho e tosa",
     descricao: "Pet shop completo com produtos e serviços para animais.",
     endereco: "Rua Agostinho Alcalá, 76 - Vila Alcalá",
     telefone: "(15) 99744-8363",
@@ -164,7 +200,7 @@ export const comercios: Comercio[] = [
   {
     id: "md-extintores",
     nome: "MD Extintores",
-    categoria: "servicos",
+    categoria: "alvara e licenças",
     descricao: "A primeira de Porto Feliz, especializada em extintores.",
     endereco: "Rua Armando de Salles Oliveira, 130 - Vila Progresso",
     telefone: "(15) 99747-7510",
@@ -230,7 +266,7 @@ export const comercios: Comercio[] = [
   {
     id: "fonseca-projetos",
     nome: "Fonseca Projetos",
-    categoria: "servicos",
+    categoria: "alvara e licenças",
     descricao: "Segurança e Conformidade Profissional.",
     endereco: "",
     telefone: "(15) 99115-6870",
@@ -265,7 +301,7 @@ export const comercios: Comercio[] = [
   {
     id: "movepar",
     nome: "Movepar",
-    categoria: "varejo",
+    categoria: "moveis e decoracao",
     descricao: "Loja de móveis e decoração com estilo.",
     endereco: "Avenida Getúlio Vargas, 271 - Bambu",
     telefone: "(15) 99713-9132",
@@ -297,7 +333,7 @@ export const comercios: Comercio[] = [
   {
     id: "tapecaria-antunes",
     nome: "Antunes Tapeçaria",
-    categoria: "varejo",
+    categoria: "tapeçaria",
     descricao: "Loja especializada em tapeçaria e estofados.",
     endereco: "Rua João Portela Sobrinho, 616 - Centro",
     telefone: "(15) 99758-9870",
@@ -324,15 +360,13 @@ export const comercios: Comercio[] = [
   },
   // Exemplos de anúncios gratuitos
   {
-    /*
-    {
-    id: "padaria-central",
-    nome: "Padaria Central",
-    categoria: "alimentacao",
-    descricao: "Padaria tradicional no centro da cidade",
-    endereco: "Rua das Flores, 123 - Centro",
-    telefone: "(15) 3261-1234",
-    horarios: "Seg-Dom: 06:00 às 20:00",
+    id: "amc",
+    nome: "AMC",
+    categoria: "academia",
+    descricao: "Academia moderna com equipamentos de última geração",
+    endereco: "Av. Antônio Pires de Almeida, 811",
+    telefone: "(15) 99712-4530",
+    horarios: "Seg-Sex: 06:00 às 22:00,\nSáb: 06:00 às 13:00,\nDom: Fechado",
     avaliacao: 4.2,
     totalAvaliacoes: 45,
     imagem:
@@ -366,6 +400,5 @@ export const comercios: Comercio[] = [
     imagem:
       "https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=800",
     tipoAnuncio: "gratuito",
-  },*/
   },
 ];

@@ -1,6 +1,5 @@
 import React, { useState } from "react";
-import { Search, MapPin } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Search } from "lucide-react";
 import logo from "../assets/logo.png";
 
 interface HeaderProps {
@@ -35,16 +34,15 @@ const Header: React.FC<HeaderProps> = ({ onSearch }) => {
 
   return (
     <header className="bg-white shadow-lg sticky top-0 z-50">
-      
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <Link to="/" className="flex items-center space-x-2">
+          <div className="flex items-center space-x-2">
             <img src={logo} className="h-12 w-auto" alt="Guia Mais logo" />
             <div>
               <h1 className="text-xl font-bold text-[#112342]">GUIA+</h1>
               <p className="text-xs text-gray-500">Comércios locais</p>
             </div>
-          </Link>
+          </div>
 
           {onSearch && (
             <div className="flex-1 max-w-lg mx-8">
@@ -61,33 +59,10 @@ const Header: React.FC<HeaderProps> = ({ onSearch }) => {
               </form>
             </div>
           )}
-
-          <nav className="hidden md:flex space-x-6">
-            <Link
-              to="/"
-              className="text-gray-700 hover:text-blue-600 transition-colors"
-            >
-              HOME
-            </Link>
-            <Link
-              to="/categorias"
-              className="text-gray-700 hover:text-blue-600 transition-colors"
-            >
-              CATEGORIAS
-            </Link>
-            {/*<Link
-              to="/cidade"
-              className="text-gray-700 hover:text-blue-600 transition-colors"
-            >
-              Cidade
-            </Link>*/}
-          </nav>
         </div>
       </div>
     </header>
-    
   );
 };
-
 
 export default Header;

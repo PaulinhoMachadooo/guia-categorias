@@ -30,7 +30,7 @@ const ComercioDetail: React.FC = () => {
             <h1 className="text-2xl font-bold text-gray-900 mb-4">
               Estabelecimento não encontrado
             </h1>
-            <Link to="/" className="text-blue-600 hover:text-blue-700">
+            <Link to="/comercio" className="text-blue-600 hover:text-blue-700">
               Voltar ao início
             </Link>
           </div>
@@ -54,7 +54,7 @@ const ComercioDetail: React.FC = () => {
               contato diretamente.
             </p>
             <Link
-              to="/"
+              to="/comercio"
               className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
             >
               <ArrowLeft className="h-4 w-4 mr-2" />
@@ -101,8 +101,8 @@ const ComercioDetail: React.FC = () => {
           to="/"
           className="inline-flex items-center text-gray-600 hover:text-gray-900 mb-6"
         >
-          {/*<ArrowLeft className="h-4 w-4 mr-2" />
-          Voltar*/}
+          <ArrowLeft className="h-4 w-4 mr-2" />
+          Voltar
         </Link>
 
         <div
