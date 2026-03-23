@@ -32,7 +32,7 @@ const SearchResults: React.FC = () => {
     const matchedCategorias = categorias.filter(
       (categoria) =>
         categoria.nome.toLowerCase().includes(query) ||
-        categoria.descricao.toLowerCase().includes(query)
+        categoria.descricao.toLowerCase().includes(query),
     );
 
     const matchedComercios = comercios.filter(
@@ -41,8 +41,8 @@ const SearchResults: React.FC = () => {
         comercio.descricao.toLowerCase().includes(query) ||
         (comercio.especialidades &&
           comercio.especialidades.some((esp) =>
-            esp.toLowerCase().includes(query)
-          ))
+            esp.toLowerCase().includes(query),
+          )),
     );
 
     return {

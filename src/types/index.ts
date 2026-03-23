@@ -11,6 +11,8 @@ export interface Comercio {
   avaliacao: number;
   totalAvaliacoes: number;
   imagem: string;
+  video?: string;
+  mediaType?: "image" | "video";
   galeria?: string[];
   especialidades?: string[];
   instagram?: string;

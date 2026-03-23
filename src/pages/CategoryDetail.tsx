@@ -5,6 +5,7 @@ import * as Icons from "lucide-react";
 import Header from "../components/Header";
 import ComercioCard from "../components/ComercioCard";
 import { categorias, comercios } from "../data/comercios";
+import { searchMatch } from "../utils/searchUtils";
 
 function CategoryDetail() {
   const { id } = useParams<{ id: string }>();
@@ -17,8 +18,10 @@ function CategoryDetail() {
     if (!searchQuery) return filtered;
     return filtered.filter(
       (comercio) =>
-        comercio.nome.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        comercio.descricao.toLowerCase().includes(searchQuery.toLowerCase())
+        searchMatch(comercio.nome, searchQuery) ||
+        searchMatch(comercio.descricao, searchQuery) ||
+        (comercio.especialidades &&
+          comercio.especialidades.some((esp) => searchMatch(esp, searchQuery))),
     );
   }, [id, searchQuery]);
 
@@ -31,11 +34,8 @@ function CategoryDetail() {
             <h1 className="text-2xl font-bold text-gray-900 mb-4">
               Categoria não encontrada
             </h1>
-            <Link
-              to="/"
-              className="text-blue-600 hover:text-blue-700"
-            >
-              Voltar
+            <Link to="/" className="text-blue-600 hover:text-blue-700">
+              Voltar ao início
             </Link>
           </div>
         </div>

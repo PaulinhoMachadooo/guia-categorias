@@ -115,11 +115,23 @@ const ComercioDetail: React.FC = () => {
           data-aos="fade-up"
         >
           <div className="relative h-64 sm:h-80">
-            <img
-              src={comercio.imagem}
-              alt={comercio.nome}
-              className="w-full h-full object-cover"
-            />
+            {comercio.mediaType === "video" && comercio.video ? (
+              <video
+                src={comercio.video}
+                className="w-full h-full object-cover"
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+              />
+            ) : (
+              <img
+                src={comercio.imagem}
+                alt={comercio.nome}
+                className="w-full h-full object-cover"
+              />
+            )}
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
             <div className="absolute bottom-6 left-6 text-white">
               <div className="flex items-center space-x-3 mb-2">
